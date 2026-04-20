@@ -1,0 +1,9 @@
+{
+  "name": "justin-plugins",
+  "version": "0.1.0",
+  "description": "Personal Claude Code skills by Chimmy-Ultra. Currently includes kostolany-commodities (agricultural futures speculator framework).",
+  "author": {
+    "name": "Chimmy-Ultra",
+    "email": "chimmywei@gmail.com"
+  }
+}
